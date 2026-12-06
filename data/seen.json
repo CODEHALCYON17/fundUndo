@@ -21,7 +21,7 @@
     "title": "IEEE Electron Devices Society & Tech4Good Call for Proposals",
     "amount": "$2,500-$10,000",
     "deadline": "Not specified",
-    "summary": "Project grants for IEEE EDS members to implement technology‑focused solutions addressing local agricultural, water/sanitation, or clean energy challenges, with funding up to six months."
+    "summary": "Project grants for IEEE EDS members to implement grassroots technology projects that address local agricultural, clean water, or clean energy challenges, with funding up to six months."
   },
   "a945bbc27f055edc9743adeb6d3800e2631f8e22": {
     "title": "IEEE Region 8 Tech Catalyst Program 2026",
@@ -45,13 +45,13 @@
     "title": "IEEE AP-S Tech for Impact Challenge",
     "amount": "up to US$25,000",
     "deadline": "23 August 2026",
-    "summary": "Teams of 3–8 IEEE AP‑S members can propose antenna and propagation solutions for disaster response, aligned with UN SDG 9 or 13, and the two winning teams receive a grant to implement their project over one year."
+    "summary": "Teams of 3‑8 IEEE AP‑S members can apply to receive up to US$25,000 to implement a solution that leverages antenna and propagation expertise for effective disaster response, aligned with UN SDG 9 or SDG 13."
   },
   "09088a4ebb3e0ea0a82748783a384003d9bc478a": {
     "title": "IEEE AP-S Undergraduate Summer Research Scholarship (USRS)",
     "amount": "$3,000",
     "deadline": "Not specified",
-    "summary": "Provides funding for undergraduate students worldwide to conduct a 16‑week research program in antenna and propagation topics under a faculty or industry supervisor."
+    "summary": "Provides a 16‑week research program for undergraduate students worldwide under a faculty or industry supervisor, supporting projects within AP‑S areas."
   },
   "a061bfec9a1128b7c0ff105600709b18f4d23b24": {
     "title": "IEEE AP-S Eugene F. Knott Memorial Pre-Doctoral Research Grants",
@@ -67,15 +67,15 @@
   },
   "c781a7f4949e9a6bc31fe86ccb8cc5de93596be8": {
     "title": "IEEE Antennas and Propagation Society Fellowship",
-    "amount": "Not specified (program budget $240,000 annually)",
+    "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Supports graduate students and postdoctoral fellows worldwide to pursue research projects in antenna and propagation areas, emphasizing diversity."
+    "summary": "Provides fellowship support for graduate students and postdoctoral fellows worldwide to pursue research in AP‑S interest areas, emphasizing diversity."
   },
   "6adcb5f48dbeac0b59d8bc5b7f53154e698fabeb": {
     "title": "IEEE Leopold B. Felsen Research Grant for Electromagnetics",
     "amount": "$5,000",
     "deadline": "Not specified",
-    "summary": "Provides a grant and plaque to a promising young professional for a research project on fundamental electromagnetics."
+    "summary": "Awarded to a promising young professional to conduct a research project on fundamental aspects of electromagnetics."
   },
   "0ae08ed87708a88c8d5563d8eeec29367af68c27": {
     "title": "IEEE AP-S Mojgan Daneshmand Grant for Women",
@@ -207,71 +207,71 @@
     "title": "WEIGD Student Support Fund",
     "amount": "Up to US $4,000 per year",
     "deadline": "Not specified",
-    "summary": "Covers up to US $4,000 of IEEE Computer Society membership dues each year for students who demonstrate a commitment to a computer science career."
+    "summary": "Provides up to $4,000 of IEEE Computer Society membership dues each year for students pursuing a computer science career."
   },
   "2c3f070d14a29957ea6d13e03ff0f5d522788d20": {
     "title": "IEEE Foundation Funding Request",
     "amount": "$5,000-$50,000",
     "deadline": "Not specified",
-    "summary": "General funding requests for IEEE organizational units to support new or existing projects, workshops, and programs that align with IEEE’s mission and pillars."
+    "summary": "Funding for IEEE organizational units (regions, sections, societies, chapters, etc.) to support new or existing projects, programs, workshops, or fundraising match opportunities that have measurable impact."
   },
   "726aaff2c133c65a80bf60296b31d8e3f5608490": {
     "title": "IEEE Young Professionals Event Funding",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Funding for events organized by IEEE Young Professionals chapters and groups to support activities that engage young professionals in technology."
+    "summary": "Funding for local Young Professionals events organized by IEEE OUs."
   },
   "9dda91b95a7625dee3f8bff7d7849c28db9c5d7b": {
     "title": "IEEE Students SPAx Events",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Funding for student branch activities and events under the SPAx (Student Professional Awareness) program to promote student engagement and professional development."
+    "summary": "Funding for student‑focused SPAx events organized by IEEE student branches and related groups."
   },
   "e22e48838afb21da45640e55d0d3221d991dc24e": {
     "title": "Scholarships",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Financial awards for IEEE Student members to support their advancement from Student to Young Professional and beyond."
+    "summary": "IEEE offers a variety of scholarships for IEEE Student members to help finance advancement from Student to Young Professional and beyond."
   },
   "d0711218fb4fa680fabc04e3966d15855a295ef2": {
     "title": "Student Travel Grants",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Grants from the IEEE Foundation to support student travel for education and research opportunities outside the local area."
+    "summary": "The IEEE Foundation supports Education Funds including Student Travel Grants to help students focus on advancing their potential in areas not local to them."
   },
   "b2b54eb6b90f6b5294e630392f8995106cb93168": {
     "title": "Fellowships",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "IEEE Student members can connect with fellow members and access fellowship opportunities for networking and professional growth."
+    "summary": "IEEE Student members can connect to a large network of fellow members and discover fellowship opportunities aligned with their interests."
   },
   "b91038bf65963f8bcdf1321b5715405618906a34": {
     "title": "IEEE AP-S Eugene F. Knott Memorial Pre‑Doctoral Research Grants",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Supports pre‑doctoral students conducting research in electromagnetics under a faculty member who is an IEEE AP‑S member at their institution."
+    "summary": "Supports pre‑doctoral students conducting research under a faculty member who is an IEEE AP‑S member, in electromagnetics or related fields."
   },
   "42207efe42d26b4e48eeb23ec0a0c680c62137a6": {
     "title": "IEEE AP‑S Doctoral Research Grants",
-    "amount": "$5,000 each (up to ten grants per year)",
+    "amount": "$5,000",
     "deadline": "Not specified",
-    "summary": "Awards up to ten $5,000 grants annually to doctoral students pursuing research in electromagnetics under a faculty member who is an IEEE AP‑S member."
+    "summary": "Awards up to ten PhD grants of $5,000 each to doctoral students pursuing research in electromagnetics under a faculty mentor who is an IEEE AP‑S member."
   },
   "d524111cedaf3d150bc49c548a0d340b21180646": {
     "title": "IEEE Antennas and Propagation Society Mojgan Daneshmand Grant for Women",
-    "amount": "$1,500 per grant (up to 12 grants annually)",
+    "amount": "$1,500",
     "deadline": "Not specified",
-    "summary": "Awards women researchers in antenna and propagation, covering the grant amount plus symposium registration and banquet ticket."
+    "summary": "Up to 12 grants of $1,500 each annually, primarily for women applicants across all continents, covering the grant, symposium registration, and banquet ticket."
   },
   "b1b34de76bd59d00a7d863cb220f46ed760e8260": {
     "title": "IEEE AP‑S Educational Initiatives Program",
-    "amount": "Up to $5,000",
+    "amount": "$5,000",
     "deadline": "Not specified",
-    "summary": "Funds development of educational resources for educators, students, and the public within electromagnetics, propagation, and antennas."
+    "summary": "Grants up to $5,000 to develop educational resources for educators, students, and the public in electromagnetics, propagation, and antennas."
   },
   "a6272caefa60d36af5c4f8e49d58f8636292506b": {
     "title": "IEEE Tech4Good Project Grants",
-    "amount": "$2,500-$10,000 per project",
+    "amount": "$2,500 - $10,000 per project",
     "deadline": "Letter of Intent deadline: 15 March 2026",
     "summary": "Grants for IEEE member teams to implement community‑focused technology projects that address UN Sustainable Development Goals. Teams must partner with a local organization and submit a Letter of Intent followed by a full application."
   },
@@ -296,14 +296,14 @@
   "28ef95a5d7a931306fbebcd5913a46404d14571a": {
     "title": "IEEE Signal Processing Society (SPS) Scholarship Program",
     "amount": "Up to US$7,000 total over three years (Year 1: up to US$2,000; Year 2: up to US$2,000; Year 3: up to US$3,000)",
-    "deadline": "30 June (application period opens 1 March)",
+    "deadline": "30 June",
     "summary": "Scholarships for undergraduate or graduate students pursuing signal processing education, providing financial support, a certificate, publicity, and mentorship. Open to students from all IEEE regions who meet GPA and coursework requirements."
   },
   "ebc4da2653d2ac5f591d88b00e601cc3a52b784d": {
     "title": "IEEE ICASSP Conference Travel Grant",
     "amount": "Typically up to US$750 (same region) or up to US$1500 (other regions)",
     "deadline": "Not specified",
-    "summary": "Provides reimbursement for travel expenses (airfare, accommodation, transit) for SPS members with an accepted paper to attend the ICASSP conference in person."
+    "summary": "Provides reimbursement for travel expenses (airfare, accommodations, transit) for SPS members with an accepted paper to attend the ICASSP conference in person."
   },
   "f98a24194cd69c1b1e0fb0e53e3ab97fbe126ea2": {
     "title": "IEEE ICIP Conference Travel Grant",
@@ -315,19 +315,19 @@
     "title": "Travel Grants for Practicing Engineers",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Travel support for practicing engineers who are SPS members to attend approved conferences, subject to eligibility and funding availability."
+    "summary": "Travel support for practicing engineers who are SPS members to attend approved conferences, subject to eligibility and need."
   },
   "d23864b358ed64563d7080c322b14e6e62fd04a4": {
     "title": "Certified Chapter Student Travel Grants",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Travel grants for student members of SPS chapters to attend conferences, requiring an accepted paper and a reference letter."
+    "summary": "Travel grants for SPS student members who are part of certified chapters, to support attendance at approved conferences."
   },
   "074c24d6a3a96f206bf51eb316b919e83cc580b7": {
     "title": "ICASSP and ICIP Student Travel Grants",
     "amount": "Typically up to US$750 (same region) or up to US$1500 (other regions)",
     "deadline": "Not specified",
-    "summary": "Travel grants for student authors with accepted papers to attend ICASSP or ICIP conferences, covering airfare, accommodation, and transit."
+    "summary": "Travel grants for SPS student members with an accepted paper to attend ICASSP or ICIP conferences in person."
   },
   "8634a9504c53050a2a6d986b95032658fbd8fe70": {
     "title": "Richard E. Merwin Scholarship",
@@ -338,32 +338,32 @@
   "330076016b7a4be8b8f1ececba90d50bdd39d8d6": {
     "title": "Lance Stafford Larson Paper Contest",
     "amount": "$500",
-    "deadline": "31 October",
+    "deadline": "1 October - 31 October",
     "summary": "Encourages students to develop excellence in their communication skills and achievement in the field of computer science through a paper competition."
   },
   "4d5048862b120baf83eaba4221f572f0f73daae3": {
     "title": "WEIGD Student Support Fund",
-    "amount": "$4,000 worth of IEEE Computer Society memberships annually",
+    "amount": "$4,000",
     "deadline": "15 July 2026",
-    "summary": "Provides funding to cover the cost of IEEE Computer Society memberships for eligible students."
+    "summary": "Provides up to US$4,000 worth of IEEE Computer Society memberships annually to support student members."
   },
   "4c0bba259ecd8dad9553ec655677fa7a94f4aabf": {
     "title": "Student Transition and Elevation Partnership (STEP) Funding",
     "amount": "Maximum award is US$500",
     "deadline": "Not specified",
-    "summary": "Provides up to $500 for events that unite IEEE Young Professionals and IEEE Students to facilitate the transition from student to young professional, showcasing membership benefits and YP services."
+    "summary": "Provides up to $500 for events that unite IEEE Young Professionals and IEEE Students to facilitate the transition from student to young professional and showcase IEEE membership benefits."
   },
   "cb819e1a373b689c9dba0e4623fe173a2728fc48": {
     "title": "Local Activity Funding",
     "amount": "Maximum award is US$750",
     "deadline": "Not specified",
-    "summary": "Offers up to $750 to support local-level initiatives and activities that engage IEEE members in technical and non‑technical events, potentially involving industry, academia, or government partnerships."
+    "summary": "Offers up to $750 to support local-level initiatives and activities that engage IEEE members in technical and non‑technical events, potentially involving industry, academia, government, or other partners."
   },
   "187d2ef6a497154b15ea97b2882d32478c244b1b": {
     "title": "Meet-up Funding",
     "amount": "Maximum award is US$1,500",
     "deadline": "Not specified",
-    "summary": "Grants up to $1,500 to support IEEE members in a shared geographic area to organize networking meet‑ups, often co‑located with larger events, to foster professional relationships and feedback."
+    "summary": "Provides up to $1,500 to support IEEE members in a shared geographical area to organize networking meet‑ups, often co‑located with larger events."
   },
   "5f8a98f3ca0f92c0789478dea08afca8dc08b57d": {
     "title": "IEEE RAS Member Support Program",
@@ -391,27 +391,27 @@
   },
   "3a624b03a90f31799b5a541280e814d9ffc01606": {
     "title": "Seasonal Schools in Signal Processing (S3P)",
-    "amount": "Up to US$3,500 for in‑person or hybrid events",
+    "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Funding for seasonal school events that provide specialized background in signal‑processing topics through virtual tutorials and applications."
+    "summary": "Grants to organize specialized, multi‑day schools that give attendees in‑depth training on selected signal‑processing topics."
   },
   "f9a6b3d9cafcde3ccc47acdb8608ab9190434f65": {
     "title": "Forums",
-    "amount": "Up to US$3,500 for in‑person or hybrid events",
+    "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Funding for industry‑focused networking events such as panel sessions, presentations, or lectures by industry experts."
+    "summary": "Funding for networking events with industry‑focused panels, presentations, or lectures that address topics of interest to industry members."
   },
   "78f3066641ce745a1a4680425b55a14ed06e6788": {
     "title": "Regional Meetings",
-    "amount": "Up to US$3,500 for in‑person or hybrid events",
+    "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Funding for local high‑quality technical events (workshops, small conferences) serving the regional community, may include conference paper publications."
+    "summary": "Supports local high‑quality technical events such as workshops or small conferences serving regional SPS members."
   },
   "3c3153fb03b7da0370d9af67c10d605820a47ed4": {
     "title": "Chapter Initiatives",
-    "amount": "Up to US$3,500 for in‑person or hybrid events",
+    "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Funding for chapter‑submitted events such as specialized technical sessions, industry executive meetings, outreach to schools, design competitions, and other ideas."
+    "summary": "Funding for chapter‑submitted events that provide specialized signal‑processing training, industry engagement, outreach, or design competitions."
   },
   "b70416795270cfd31148f99290a30a7a2ba89891": {
     "title": "Member Driven Initiatives (MDI) Funding",
@@ -429,19 +429,19 @@
     "title": "Additional Chapter Support",
     "amount": "$500 per SPS Chapter annually",
     "deadline": "Not specified",
-    "summary": "Reimburses up to $500 per year for coffee breaks and small social gatherings associated with chapter meetings, subject to pre‑approval by the Program Coordinator."
+    "summary": "Reimburses up to $500 per year for coffee breaks and small social gatherings associated with chapter meetings, subject to pre‑approval."
   },
   "1f7d0da275acec328421c4c37a7601dc4d0ad000": {
     "title": "Student Branch Chapter Support",
-    "amount": "$500 per Student Branch Chapter annually",
+    "amount": "$500 annually per Student Branch Chapter",
     "deadline": "Not specified",
-    "summary": "Provides $500 up‑front each year to Student Branch Chapters for invited speakers, career‑development activities, social functions, and related events, with receipt submission required after the event."
+    "summary": "Provides up‑front funding for invited speakers, career‑development activities, soft‑skill training, and social functions, with receipt submission required after the event."
   },
   "0f0a26e55c04dfa0b5a48d81caa030f3e587146c": {
     "title": "Student Branch Chapter Growth Reward",
-    "amount": "$25 per new member (up to $250 annually)",
+    "amount": "$25 per new member, up to $250 annually",
     "deadline": "Not specified",
-    "summary": "Awards $25 for each new member recruited by a Student Branch Chapter, up to $250 per year, to be used for networking events, soft‑skill training, social functions, and related activities."
+    "summary": "Awards $25 for each new member recruited by a Student Branch Chapter, up to $250 per year, to be used for networking events, training, and related activities."
   },
   "873283c2bec75e64b80cd15f87adde25deabe0a0": {
     "title": "SPS Day Photo Contest",
@@ -481,9 +481,9 @@
   },
   "db894d433bd207fa30970c7d9c88b42c979088cc": {
     "title": "Chapter Grants",
-    "amount": "Small Grants – up to US $500; Medium – US $500–$1,000; Large – US $1,000–$2,000",
-    "deadline": "Not specified",
-    "summary": "Funding for member‑driven chapter activities and events; student branch chapters may apply for small grants only. Applications are currently closed for 2026 and will reopen on 1 January 2027."
+    "amount": "Small – up to US $500; Medium – US $500‑$1,000; Large – US $1,000‑$2,000",
+    "deadline": "Applications closed for 2026; will reopen on 1 January 2027",
+    "summary": "Grants for IEEE Computer Society chapters to support member‑driven activities and events. Student branch chapters may apply for small grants only."
   },
   "0231b5299eaf2e62aec5fb1789873a9fdd886e76": {
     "title": "Distinguished Visitor Program",
@@ -507,115 +507,115 @@
     "title": "IEEE Consumer Technology Society Student Scholarship",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Scholarship for students supported by the IEEE Consumer Technology Society."
+    "summary": "Scholarship for students interested in consumer technology topics."
   },
   "d212f3500cae45f6801761fbcce9db70acee8e56": {
     "title": "IEEE Dayton Section Krishna M. Pasala, PH.D. Memorial Scholarship",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Memorial scholarship for students administered by the IEEE Dayton Section."
+    "summary": "Memorial scholarship for undergraduate students supported by the Dayton Section."
   },
   "b393e6de3bd83e28483202b3a131a51da3e27a1e": {
     "title": "IEEE Electromagnetic Compatibility Society James C. Klouda Memorial Scholarship",
     "amount": "$1000",
     "deadline": "Not specified",
-    "summary": "Memorial scholarship for students in the EMC field."
+    "summary": "Scholarship for students pursuing studies in electromagnetic compatibility."
   },
   "d64e86b63880f4f5668bcde86832e5379b0dbbf1": {
     "title": "IEEE Electron Devices Society Undergraduate Student Scholarship",
     "amount": "US$1,000",
     "deadline": "July 15, 2026",
-    "summary": "Undergraduate scholarship for students in electron devices."
+    "summary": "Undergraduate scholarship for students in electron devices and related fields."
   },
   "676aca756f660bb039e120fc934dd20f18e85d44": {
     "title": "IEEE Power & Energy Society Erich Gunther Future Power Innovator Scholarship",
     "amount": "US $2,500",
     "deadline": "8 July",
-    "summary": "Scholarship supporting innovative power engineering projects."
+    "summary": "Scholarship supporting innovative projects in power and energy."
   },
   "be045a48001e438431cdfc33905f31d6b6fb55cb": {
     "title": "IEEE Power & Energy Society G. Ray Ekenstam Memorial Scholarship",
     "amount": "US$5,000",
-    "deadline": "30 April",
-    "summary": "Memorial scholarship for power and energy students."
+    "deadline": "Mar 1",
+    "summary": "Memorial scholarship for undergraduate students in power and energy disciplines."
   },
   "318fa3955c77337658e71fcec0500c0d0c7e3532": {
     "title": "IEEE Power & Energy Society John & JoAnn McDonald Undergraduate Scholarship",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Undergraduate scholarship for power and energy students."
+    "summary": "Undergraduate scholarship for students in power and energy fields."
   },
   "83fd1215b2e8316bedbc3e2b266f80c3151dcd14": {
     "title": "IEEE Power & Energy Society Scholarship Plus Program",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Program providing additional scholarship funding for power and energy students."
+    "summary": "Program providing additional scholarship funding for eligible power and energy students."
   },
   "d4862cd1746ff5baccbcf89767ea901c6b6c2d44": {
     "title": "IEEE Power & Energy Society Scholarship Plus Hoveida Family Scholars",
     "amount": "Up to $10,000 per qualifying scholar (1st & 2nd year – $3,000 each year; 3rd year – $4,000)",
     "deadline": "14 May (Extended)",
-    "summary": "Scholarship for power and energy students funded by the Hoveida Family Foundation."
+    "summary": "Scholarship program for power and energy students funded by the Hoveida Family."
   },
   "1dba68672c7915698d895879be0092cc4d156e3c": {
     "title": "IEEE Richland Section Jim Thomas Memorial Scholarship",
     "amount": "$1500",
     "deadline": "4pm on November 12, 2026",
-    "summary": "Memorial scholarship for students in the Richland Section."
+    "summary": "Memorial scholarship for students supported by the Richland Section."
   },
   "1471eaddcc66fd915fc57f88a5ac8e8eba891421": {
     "title": "IEEE Signal Processing Society Scholarship Program",
     "amount": "Up to US$7,000",
     "deadline": "30 June",
-    "summary": "Scholarship program for students in signal processing."
+    "summary": "Scholarship program for students in signal processing and related areas."
   },
   "557a4cfa7a62e23279e349efe951a205d0ce2031": {
     "title": "IEEE Women in Engineering Frances B. Hugle Scholarship",
     "amount": "$2,500",
     "deadline": "Not specified",
-    "summary": "Scholarship for women in engineering supporting academic pursuits."
+    "summary": "Scholarship supporting women pursuing engineering education and careers."
   },
   "b82a662d0433bc97d40c070c2977ae51b1107317": {
     "title": "IEEE Women in Engineering International Scholarship",
     "amount": "US$2,500",
     "deadline": "Not specified",
-    "summary": "International scholarship for women pursuing engineering studies."
+    "summary": "International scholarship for women engineers worldwide."
   },
   "ad8f4afc77d64d9d9f3cd55cdbe436d9cd330f92": {
     "title": "IEEE Aerospace and Electronic Systems Michael C. Wicks Radar Student Travel Grant",
-    "amount": "$5,000 (plus $1,000 every 5th year)",
+    "amount": "$5,000",
     "deadline": "Not specified",
-    "summary": "Travel grant for students attending radar-related conferences."
+    "summary": "Travel grant for students attending radar‑related conferences and events."
   },
   "6d115b17a245de47a379c54c4e7beda0cbf3e9a9": {
     "title": "IEEE Circuits & Systems Society Charles DeSoer LiSSA Attendance Grant",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Attendance grant for the IEEE Biomedical Circuits and Systems Conference."
+    "summary": "Attendance grant for students to participate in the BioCAS conference."
   },
   "5531d0d04cfbe662770df43355fd4ab662306e89": {
     "title": "IEEE Circuits & Systems Society Student Travel Grants",
     "amount": "$1,500 per student",
     "deadline": "Not specified",
-    "summary": "Travel grants for students attending Circuits & Systems conferences."
+    "summary": "Travel grants for students attending IEEE Circuits & Systems conferences."
   },
   "5f1347719115fc50aa10880a00fe1af4119d0fa5": {
     "title": "IEEE Industry Applications Society Myron Zucker Travel Grants",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Travel grants for students in industry applications engineering."
+    "summary": "Travel grants for students to attend industry‑applications related events."
   },
   "6eac10c4b0e5ebacdcef3aa721f1fa3cd3629abe": {
     "title": "IEEE Vehicular Technology Society Student Travel Awards",
     "amount": "$1,000 USD",
     "deadline": "Not specified",
-    "summary": "Travel awards for students attending vehicular technology events."
+    "summary": "Travel awards for students presenting at vehicular technology conferences."
   },
   "d9891349a35f3d4bbc230f578073ab39d9204287": {
     "title": "IEEE Philadelphia Section Michel Goutmann Student Travel Grant Program",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Travel grant program for students supported by the Philadelphia Section."
+    "summary": "Travel grant program administered by the Philadelphia Section for student attendees."
   },
   "b599b5b1a397622b44b9cae579638c33ff5c7f74": {
     "title": "IEEE Antennas and Propagation Society Eugene F. Knott Memorial Pre-doctoral Research Grant",
@@ -639,7 +639,7 @@
     "title": "IEEE Nuclear and Plasma Sciences Society Glenn F. Knoll Graduate Educational Grant",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Graduate educational grant for research in nuclear and plasma sciences."
+    "summary": "Educational grant for graduate students in nuclear and plasma sciences."
   },
   "46a266a360934b018ad538a860d28c58a88896ff": {
     "title": "IEEE Nuclear and Plasma Sciences Society Edward J. Hoffman Early Career Development Grant",
@@ -649,33 +649,33 @@
   },
   "341bfa917346881b375857f22bb3cd4b7cc13604": {
     "title": "IEEE Power & Energy Society Outstanding Student Scholarship",
-    "amount": "Not specified",
-    "deadline": "Not specified",
-    "summary": "Scholarship recognizing outstanding power and energy students."
+    "amount": "$10,000",
+    "deadline": "1 March",
+    "summary": "Scholarship recognizing outstanding undergraduate students in power and energy."
   },
   "177a01813269f41cb072831580b73b1b5836413f": {
     "title": "IEEE Power Electronics Society Graduate Studies Scholarship and IEEE PELS Jan Abraham “Braham” Ferreira Scholarship",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Graduate scholarships for power electronics students."
+    "summary": "Graduate scholarships for students in power electronics and related research."
   },
   "bc9989f7894b9b94c6c36fd272af77cdee4ebf2b": {
     "title": "IEEE Region 3 James H. Graham Cybersecurity Scholarship",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Scholarship for cybersecurity students in IEEE Region 3."
+    "summary": "Scholarship for students in cybersecurity within IEEE Region 3."
   },
   "aab653ba3613ce4c6b1069abc455c1493b6e1c92": {
     "title": "IEEE Systems Council James O. Gray Scholarship",
     "amount": "6000 USD",
     "deadline": "1 January (11:59 PM UTC)",
-    "summary": "Scholarship for students in systems engineering disciplines."
+    "summary": "Scholarship for students pursuing studies in systems engineering and related fields."
   },
   "b5c35c2c7130ae99a1a6aac59fea2d05bf0d1580": {
     "title": "IEEE Charles LeGeyt Fortescue Scholarship",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Scholarship supporting graduate study in electrical engineering."
+    "summary": "Scholarship supporting undergraduate and graduate students in electrical engineering."
   },
   "5ce00734eada58f078b482cc332784d3fa6d7955": {
     "title": "IEEE Life Member Committee Graduate Fellowship",
@@ -685,21 +685,21 @@
   },
   "10d3fd9f1d8d9738607989f8672709b00b88c01a": {
     "title": "IEEE Life Member Committee History Fellowship",
-    "amount": "US$25,000 plus a research budget of up to US$3,000",
+    "amount": "$25,000 plus up to $3,000 research budget",
     "deadline": "Not specified",
-    "summary": "Fellowship supporting graduate study in the history of technology."
+    "summary": "Fellowship supporting graduate research in the history of engineering and technology."
   },
   "0a473cafd167d2729cf441d4c3ec140f76b835b3": {
     "title": "IEEE-USA Washington Internships for Students of Engineering (WISE)",
     "amount": "Not specified",
     "deadline": "15 February 2027",
-    "summary": "Internship program providing work‑experience opportunities for engineering students in Washington, D.C."
+    "summary": "Internship program placing engineering students in Washington, D.C. policy and advocacy roles."
   },
   "1ec68e67606e4cc109a188f72a14853d6c623295": {
     "title": "Awards",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Students can submit projects or papers for consideration and have the opportunity to win awards and funding while gaining peer recognition."
+    "summary": "Submit projects or papers for consideration and have the opportunity to win awards and funding while gaining peer recognition."
   },
   "f61ff736f2d4d1647d4f7c0c033607951c25ada3": {
     "title": "Member Driven Initiatives Funding",
@@ -747,7 +747,7 @@
     "title": "Main Track TEP",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Provides financial support for Technical Education Programs (seasonal schools) with cutting‑edge, research‑oriented content aimed at early‑stage graduate students."
+    "summary": "Provides financial support for Technical Education Programs (seasonal schools) that focus on cutting‑edge, research‑oriented content for early‑stage graduate students."
   },
   "57345074aa5485e19a8132d0da85df3c1b8cfe38": {
     "title": "Member Driven Initiative (MDI) Program Funding",
@@ -759,7 +759,7 @@
     "title": "Emerging Technology Grants",
     "amount": "Up to US $25,000",
     "deadline": "Not specified",
-    "summary": "Provides funding of $5,000 to $25,000 for new projects, programs, or innovative activities that connect emerging technologies with the computing community. Applicants must include at least one IEEE Computer Society member on the proposal team."
+    "summary": "Provides funding of $5,000 to $25,000 for new projects, programs, or innovative activities that connect emerging technologies with the computing community. At least one team member must be an IEEE Computer Society member."
   },
   "c9b65f920c1a1254728bf88be9e1c3205781d6ab": {
     "title": "Scholarship Opportunities",
@@ -861,7 +861,7 @@
     "title": "IEEE Industry Applications Society Myron Zucker Undergraduate Student Design Contest",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Design contest for undergraduate students with prize funding."
+    "summary": "Design contest offering funding/prizes for undergraduate student projects."
   },
   "31c84123411eb435f6ff467cce4c93048ab129a0": {
     "title": "IEEE Region 3 James H Graham Cybersecurity Scholarship",
@@ -969,7 +969,7 @@
     "title": "IEEE Antennas and Propagation Society Eugene F. Knott Memorial Pre-doctoral Research Award",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Pre-doctoral research award supporting antenna and propagation studies."
+    "summary": "Research award supporting pre‑doctoral work in antennas and propagation."
   },
   "50d8ef8cc5d0ec1e585a980d50e3bcee923b379b": {
     "title": "IEEE Industry Applications Society Myron Zucker Student‑Faculty Grant Program",
@@ -1028,8 +1028,8 @@
   "ecd63348e2c70c6bc4826ebb6c857684abf42125": {
     "title": "Member Driven Initiative (MDI) Program",
     "amount": "Up to US$3,500 for in‑person or hybrid events; up to US$2,500 for virtual events",
-    "deadline": "Cycle 1 proposals typically due January; Cycle 2 proposals typically due June",
-    "summary": "General funding program for SPS members and chapters to support volunteer‑driven local activities such as schools, forums, regional meetings, and chapter events."
+    "deadline": "Not specified",
+    "summary": "Provides funding to SPS members and chapters to support volunteer‑driven local activities such as events, workshops, and meetings."
   },
   "3f3fb1998a41e6470c5c87b54e9a8cf0331aa983": {
     "title": "Conference Broadening Participation Initiatives (Student Travel Awards)",
@@ -1161,7 +1161,7 @@
     "title": "IEEE PES Scholarship Plus",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "A scholarship program that provides financial support to undergraduate engineering students in the power and energy field."
+    "summary": "A scholarship program that provides financial support to undergraduate engineering students pursuing studies in power and energy."
   },
   "0ed1a7e6a1a225b9bea82857155e43459c6b6531": {
     "title": "Chapter Grants – Small Grant",
@@ -1203,7 +1203,7 @@
     "title": "IEEE Region 8 Tech Catalyst Program",
     "amount": "$1,000-$5,000 per project",
     "deadline": "13 July 2026 (Letter of Intent deadline)",
-    "summary": "Project grants for SIGHT Groups in IEEE Region 8 to implement technological solutions to sustainable development challenges, with funding up to six months of implementation."
+    "summary": "Project grants for SIGHT Groups in IEEE Region 8 to implement technological solutions to sustainable development challenges, with funding up to six months of project work."
   },
   "7b86e96bb5f678e63f12e3b8e4685e662a514dd8": {
     "title": "IEEE Power Electronics Society Graduate Studies Scholarship and Jan Abraham “Braham” Ferreira Scholarship",
@@ -1285,15 +1285,15 @@
   },
   "2751c6e972b6fbb9dd1a3fdafe50c63ee2daeab0": {
     "title": "IEEE AP‑S C.J. Reddy Travel Grant for Graduate Students",
-    "amount": "$1,500 each (maximum of 10 grants per year)",
+    "amount": "$1,500",
     "deadline": "Not specified",
-    "summary": "Provides travel support for graduate students to attend the IEEE International Symposium on Antennas and Propagation."
+    "summary": "Provides up to ten travel grants of $1,500 each to help graduate students attend the IEEE International Symposium on Antennas and Propagation."
   },
   "ce7ddf81761150d2af12821482ea6892f3e903c2": {
     "title": "IEEE AP‑S John Volakis Travel Grant for Graduate Students",
-    "amount": "$1,500 each (maximum of 8 grants per year)",
+    "amount": "$1,500",
     "deadline": "Not specified",
-    "summary": "Offers travel assistance to graduate students for participation in the IEEE International Symposium on Antennas and Propagation."
+    "summary": "Offers up to eight travel grants of $1,500 each annually for graduate students to attend the IEEE International Symposium on Antennas and Propagation."
   },
   "1f1383411bdc169605350b866089153278b7b782": {
     "title": "IEEE AP‑S Student Travel Grants",
@@ -1305,7 +1305,7 @@
     "title": "IEEE AP‑S Raj Mittra Travel Grant",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Travel award for eligible participants, details not specified on the page."
+    "summary": "Travel grant for eligible participants (details not specified on the page)."
   },
   "95bd83c7e01fb5c47af8c39d82feec678c9f0431": {
     "title": "IEEE Computer Society Emerging Technology Grants",
@@ -1456,5 +1456,11 @@
     "amount": "Not specified",
     "deadline": "Not specified",
     "summary": "Provides student travel awards and funds for broadening participation activities at IEEE Computer Society sponsored conferences."
+  },
+  "61182844b584b49055aceb7be84a79e0f0dd19c9": {
+    "title": "TCSE Community Broadening Participation Award",
+    "amount": "Not specified",
+    "deadline": "Not specified",
+    "summary": "Funds community‑focused projects that broaden participation in STEM, such as AI immersion programs and rural digital‑divide outreach."
   }
 }
