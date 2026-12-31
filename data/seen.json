@@ -51,7 +51,7 @@
     "title": "IEEE AP-S Undergraduate Summer Research Scholarship (USRS)",
     "amount": "$3,000",
     "deadline": "Not specified",
-    "summary": "Provides a $3,000 award for undergraduate students worldwide to conduct a 16‑week research program in Antennas and Propagation under a faculty or industry supervisor."
+    "summary": "Provides funding for undergraduate students worldwide to conduct a 16‑week research program in antenna and propagation topics under a faculty or industry supervisor."
   },
   "a061bfec9a1128b7c0ff105600709b18f4d23b24": {
     "title": "IEEE AP-S Eugene F. Knott Memorial Pre-Doctoral Research Grants",
@@ -63,19 +63,19 @@
     "title": "IEEE AP-S Doctoral Research Grants",
     "amount": "$5,000",
     "deadline": "Not specified",
-    "summary": "Awards up to ten $5,000 grants each year to doctoral students pursuing research in electromagnetics under a faculty mentor who is an IEEE AP‑S member."
+    "summary": "Awards up to ten PhD grants each year to doctoral students pursuing research in electromagnetics under a faculty member who is an IEEE AP‑S member."
   },
   "c781a7f4949e9a6bc31fe86ccb8cc5de93596be8": {
     "title": "IEEE Antennas and Propagation Society Fellowship",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Annual fellowship program with a total allocation of $240,000 to support graduate students and postdoctoral fellows worldwide in Antennas and Propagation research."
+    "summary": "Provides fellowship support for graduate students and postdoctoral fellows worldwide to pursue research in antenna and propagation areas, with a total annual allocation of $240,000."
   },
   "6adcb5f48dbeac0b59d8bc5b7f53154e698fabeb": {
     "title": "IEEE Leopold B. Felsen Research Grant for Electromagnetics",
     "amount": "$5,000",
     "deadline": "Not specified",
-    "summary": "Provides a $5,000 research grant and a plaque to a promising young professional for a project on fundamental electromagnetics."
+    "summary": "Awarded to a promising young professional to conduct a research project on fundamental aspects of electromagnetics."
   },
   "0ae08ed87708a88c8d5563d8eeec29367af68c27": {
     "title": "IEEE AP-S Mojgan Daneshmand Grant for Women",
@@ -87,19 +87,19 @@
     "title": "IEEE AP-S Educational Initiatives Program",
     "amount": "$5,000",
     "deadline": "Not specified",
-    "summary": "Grants of up to $5,000 are awarded to develop educational resources in electromagnetics, propagation, and antennas for educators, students, and the public."
+    "summary": "Grants up to $5,000 for developing educational resources in electromagnetics, propagation, and antennas for educators, students, and the public."
   },
   "121af6c3f576bb6c2ee06b8b9665c62b8fab3924": {
     "title": "IEEE AP-S C.J. Reddy Travel Grant for Graduate Students",
     "amount": "$1,500",
     "deadline": "Not specified",
-    "summary": "Provides up to ten travel grants of $1,500 each annually to help graduate students attend the IEEE International Symposium on Antennas and Propagation."
+    "summary": "Provides up to ten travel grants annually to help graduate students attend the IEEE International Symposium on Antennas and Propagation."
   },
   "be1b15e1e52bf82d8988edc4627c684643e27833": {
     "title": "IEEE AP-S John Volakis Travel Grant for Graduate Students",
     "amount": "$1,500",
     "deadline": "Not specified",
-    "summary": "Offers up to eight travel grants of $1,500 each annually to support graduate students attending the IEEE International Symposium on Antennas and Propagation."
+    "summary": "Offers up to eight travel grants each year to support graduate students attending the IEEE International Symposium on Antennas and Propagation."
   },
   "c5aa6f1777d7cf4d79f6d7ae59dd20e6bec81003": {
     "title": "IEEE AP-S Student Travel Grants",
@@ -205,9 +205,9 @@
   },
   "fcc27a3c45ada8be71699910ecc94a885ba1a22e": {
     "title": "WEIGD Student Support Fund",
-    "amount": "Up to US $4,000 per year",
+    "amount": "up to US $4,000 per year",
     "deadline": "Not specified",
-    "summary": "Covers up to $4,000 of IEEE Computer Society membership dues each year for students pursuing a computer science career."
+    "summary": "Provides up to $4,000 annually toward IEEE Computer Society membership dues for students pursuing a computer science career."
   },
   "2c3f070d14a29957ea6d13e03ff0f5d522788d20": {
     "title": "IEEE Foundation Funding Request",
@@ -219,13 +219,13 @@
     "title": "IEEE Young Professionals Event Funding",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Funding for local Young Professionals events organized by IEEE chapters or sections."
+    "summary": "Funding for Young Professionals events organized by IEEE, supporting activities that engage early‑career members and promote technology education and outreach."
   },
   "9dda91b95a7625dee3f8bff7d7849c28db9c5d7b": {
     "title": "IEEE Students SPAx Events",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Funding for student‑organized SPAx events that promote professional awareness and engagement within IEEE student branches."
+    "summary": "Funding for student‑led SPAx events, enabling IEEE student branches to host professional‑awareness activities and technology‑focused programs."
   },
   "e22e48838afb21da45640e55d0d3221d991dc24e": {
     "title": "Scholarships",
@@ -249,7 +249,7 @@
     "title": "IEEE AP-S Eugene F. Knott Memorial Pre‑Doctoral Research Grants",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Supports pre‑doctoral students conducting research under a faculty member who is an IEEE AP‑S member at an accredited institution."
+    "summary": "Supports pre‑doctoral students conducting research in electromagnetics under a faculty member who is an IEEE AP‑S member at their institution."
   },
   "42207efe42d26b4e48eeb23ec0a0c680c62137a6": {
     "title": "IEEE AP‑S Doctoral Research Grants",
@@ -261,7 +261,7 @@
     "title": "IEEE Antennas and Propagation Society Mojgan Daneshmand Grant for Women",
     "amount": "$1,500",
     "deadline": "Not specified",
-    "summary": "Offers up to 12 grants of $1,500 each annually, primarily to women applicants across six continents, covering the grant amount, symposium registration, and banquet ticket."
+    "summary": "Up to 12 grants per year, each $1,500, awarded primarily to women applicants across six continents, covering the grant amount, symposium registration, and banquet ticket."
   },
   "b1b34de76bd59d00a7d863cb220f46ed760e8260": {
     "title": "IEEE AP‑S Educational Initiatives Program",
@@ -273,7 +273,7 @@
     "title": "IEEE Tech4Good Project Grants",
     "amount": "$2,500-$10,000 per project",
     "deadline": "Letter of Intent deadline: 15 March 2026",
-    "summary": "Grants for IEEE member teams to implement community‑focused technology projects that address UN Sustainable Development Goals. Teams must partner with a local organization and submit a Letter of Intent followed by a full application."
+    "summary": "Grants for IEEE member teams to implement community‑focused technology projects that address UN Sustainable Development Goals, with funding up to six months of project work."
   },
   "908603dd6bcc754fbcfd66757d1e94a7e01bee24": {
     "title": "IEEE Region 8 & Tech4Good Tech Catalyst Program 2026",
@@ -285,13 +285,13 @@
     "title": "Gold Sponsorship Tier",
     "amount": "Up to US$5,000",
     "deadline": "Not specified",
-    "summary": "Provides up to $5,000 for a humanitarian technology event, including a keynote session, branding, exhibition space, and complimentary registrations."
+    "summary": "Provides up to $5,000 for a humanitarian technology event, including a keynote/plenary session, branding, exhibition space, and complimentary registrations."
   },
   "a7e6ee08bd07ce20b3e1f6e27f78a87962561358": {
     "title": "Silver Sponsorship Tier",
     "amount": "Up to US$2,500",
     "deadline": "Not specified",
-    "summary": "Provides up to $2,500 for a humanitarian technology event, covering a breakout session, branding, and a complimentary registration."
+    "summary": "Provides up to $2,500 for a humanitarian technology event, covering a breakout/plenary session, branding, and a complimentary registration."
   },
   "28ef95a5d7a931306fbebcd5913a46404d14571a": {
     "title": "IEEE Signal Processing Society (SPS) Scholarship Program",
@@ -309,7 +309,7 @@
     "title": "IEEE ICIP Conference Travel Grant",
     "amount": "Typically up to US$750 (same region) or up to US$1500 (other regions)",
     "deadline": "Not specified",
-    "summary": "Offers reimbursement for travel costs for SPS members who have an accepted paper to present at the ICIP conference in person."
+    "summary": "Offers reimbursement for travel costs for SPS members with an accepted paper to attend the ICIP conference in person."
   },
   "74011e2cb6f195863b6a732a0f6bf0195eed5214": {
     "title": "Travel Grants for Practicing Engineers",
@@ -343,9 +343,9 @@
   },
   "4d5048862b120baf83eaba4221f572f0f73daae3": {
     "title": "WEIGD Student Support Fund",
-    "amount": "$4,000 worth of IEEE Computer Society memberships annually",
+    "amount": "US$4,000 worth of IEEE Computer Society memberships annually",
     "deadline": "15 July 2026",
-    "summary": "Provides funding to cover the cost of IEEE Computer Society memberships for students each year."
+    "summary": "Provides up to US$4,000 in IEEE Computer Society membership fees each year to support student members."
   },
   "4c0bba259ecd8dad9553ec655677fa7a94f4aabf": {
     "title": "Student Transition and Elevation Partnership (STEP) Funding",
@@ -369,19 +369,19 @@
     "title": "IEEE RAS Member Support Program",
     "amount": "Up to $1,500 per recipient",
     "deadline": "Not specified",
-    "summary": "Provides travel support and reimbursement of eligible costs (travel and accommodation) for members, especially students or those from developing countries, to attend IEEE RAS sponsored conferences and present accepted papers."
+    "summary": "Provides travel support and reimbursement of eligible costs (travel and accommodation) for members, especially students or those from developing countries, to attend IEEE RAS sponsored conferences."
   },
   "83dc81af0f5fba88f19b8dcaa789fd09eb24ba50": {
     "title": "Chapter Start-Up Grant (up to $500)",
     "amount": "$500",
     "deadline": "Not specified",
-    "summary": "Provides up to $500 to newly formed RAS Section and Student Branch Chapters within 12 months of their formation to support initial activities."
+    "summary": "Provides up to $500 to newly formed RAS Section and Student Branch Chapters within 12 months of formation to support initial activities."
   },
   "b70c4ba7c3f09bbdbad2ecc6ada1bd227df1c30a": {
     "title": "Chapter Initiative Grant (up to $2,000)",
     "amount": "$2,000",
     "deadline": "Not specified",
-    "summary": "Offers up to $2,000 to RAS Section and Student Branch Chapters for various initiatives and projects supporting chapter activities."
+    "summary": "Offers up to $2,000 to RAS Section and Student Branch Chapters for various initiatives and projects."
   },
   "269841c62ece23b14d7ac8204e576ce7562ded49": {
     "title": "IEEE Robotics and Automation Society Technical Education Program (RAS-TEP)",
@@ -429,19 +429,19 @@
     "title": "Additional Chapter Support",
     "amount": "$500 per SPS Chapter annually",
     "deadline": "Not specified",
-    "summary": "Reimburses up to $500 per year for coffee breaks and other small social gatherings associated with chapter meetings, subject to pre‑approval by the Program Coordinator."
+    "summary": "Offers up to $500 per chapter each year for coffee breaks and small social gatherings associated with meetings, reimbursed after pre‑approval."
   },
   "1f7d0da275acec328421c4c37a7601dc4d0ad000": {
     "title": "Student Branch Chapter Support",
-    "amount": "$500 annually per Student Branch Chapter",
+    "amount": "$500 per Student Branch Chapter annually",
     "deadline": "Not specified",
-    "summary": "Provides $500 up‑front each year to support invited speakers, career‑development activities, soft‑skill training, and social functions for Student Branch Chapters, with receipt submission required after the event."
+    "summary": "Grants $500 per student branch each year to support invited speakers, career‑development activities, social functions, and related events, provided upfront with receipt submission afterward."
   },
   "0f0a26e55c04dfa0b5a48d81caa030f3e587146c": {
     "title": "Student Branch Chapter Growth Reward",
     "amount": "$25 per new member, up to $250 annually",
     "deadline": "Not specified",
-    "summary": "Awards $25 for each new member recruited by a Student Branch Chapter, up to a maximum of $250 per year, to be used for networking events, training, social functions, and related activities."
+    "summary": "Awards $25 for each new member recruited by a student branch, up to $250 per year, to be used for networking events, training, social functions, and related activities."
   },
   "873283c2bec75e64b80cd15f87adde25deabe0a0": {
     "title": "SPS Day Photo Contest",
@@ -470,14 +470,14 @@
   "908a6bc27964942b7336886f3df1b6e711ce8d5c": {
     "title": "IEEE Computer Society Broadening Participation Grant",
     "amount": "$5,000-$15,000 (larger projects also considered)",
-    "deadline": "Not specified",
+    "deadline": "Not specified (submissions currently closed)",
     "summary": "Grants for projects, programs, and events that broaden participation in computing, targeting underrepresented groups and communities worldwide."
   },
   "2ded5a2235ec0d8e490a56f4731fefce32d6b349": {
     "title": "Startup Funding for Newly Formed Chapters",
     "amount": "US $150",
     "deadline": "Not specified",
-    "summary": "Newly formed IEEE Computer Society chapters receive a one‑time startup grant of $150 to help launch their activities."
+    "summary": "Newly formed professional or student chapters receive a one‑time startup grant of $150 to help launch their activities."
   },
   "db894d433bd207fa30970c7d9c88b42c979088cc": {
     "title": "Chapter Grants",
@@ -819,19 +819,19 @@
     "title": "Chapter Grants – Small Grants",
     "amount": "up to US $500",
     "deadline": "Not specified",
-    "summary": "Funding for student branch chapters to support member‑driven activities and events, awarded on a first‑come, first‑served basis."
+    "summary": "Competitive grants of up to $500 for chapter‑driven activities; student branch chapters may apply for small grants only."
   },
   "0423db858fe97053c512d4ca7235d27a32bae116": {
     "title": "Chapter Grants – Medium Grants",
     "amount": "US $500 – $1,000",
     "deadline": "Not specified",
-    "summary": "Funding for professional sections and student chapters to support member‑driven activities and events, awarded on a first‑come, first‑served basis."
+    "summary": "Competitive grants ranging from $500 to $1,000 to support member‑driven chapter events and projects."
   },
   "4c15d0d1c92937f9f12c1f56fbf2a3673f48b76e": {
     "title": "Chapter Grants – Large Grants",
     "amount": "US $1,000 – $2,000",
     "deadline": "Not specified",
-    "summary": "Funding for professional sections and student chapters to support larger member‑driven activities and events, awarded on a first‑come, first‑served basis."
+    "summary": "Competitive grants of $1,000 to $2,000 for larger chapter initiatives; applicants must explain the impact on the chapter, the Computer Society, or the world."
   },
   "53f24d2b9728a074e9582db2de5b6eaf6fc56b09": {
     "title": "Newly formed chapters startup funding",
@@ -879,7 +879,7 @@
     "title": "Technical Education Program (RAS-TEP) – Main Track",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Provides financial support for seasonal schools (technical education programs) focused on cutting‑edge, research‑oriented content for early‑stage graduate students. Organized by the IEEE Robotics and Automation Society Educational Activities Board."
+    "summary": "Provides financial support for seasonal schools (Technical Education Programs) focused on cutting‑edge, research‑oriented content for early‑stage graduate students."
   },
   "0d06c3d2f6cb4bd4c05db77d5418e5398b2ee538": {
     "title": "Member Driven Initiative (MDI) – Cycle 1",
@@ -921,7 +921,7 @@
     "title": "AP-S Tech for Impact Challenge",
     "amount": "up to US$25,000",
     "deadline": "23 August 2026",
-    "summary": "A competition for IEEE AP‑S members to propose antenna and propagation solutions for disaster response, with two winning teams receiving a grant to implement their project over one year."
+    "summary": "Teams of 3–8 IEEE AP‑S members can apply for a grant of up to US$25,000 to develop and implement antenna and propagation solutions that enable connectivity for effective disaster response, aligned with UN SDG 9 or SDG 13."
   },
   "423d854a5b973ed60f09aee4c61e4be0e97fc1c7": {
     "title": "Member Driven Initiatives (MDI) – General Funding",
@@ -1161,7 +1161,7 @@
     "title": "IEEE PES Scholarship Plus",
     "amount": "Not specified",
     "deadline": "Not specified",
-    "summary": "Provides financial support to undergraduate engineering students pursuing studies in power and energy."
+    "summary": "A scholarship program supporting undergraduate engineering students in power and energy studies."
   },
   "0ed1a7e6a1a225b9bea82857155e43459c6b6531": {
     "title": "Chapter Grants – Small Grant",
@@ -1310,8 +1310,8 @@
   "95bd83c7e01fb5c47af8c39d82feec678c9f0431": {
     "title": "IEEE Computer Society Emerging Technology Grants",
     "amount": "US $5,000–US $25,000",
-    "deadline": "Not specified (applications currently closed; next period for 2027)",
-    "summary": "Provides funding for new projects, programs, or innovative activities that connect emerging technologies with the computing community, targeting activities not covered by existing Computer Society programs."
+    "deadline": "Not specified (applications currently closed; next cycle expected 2027)",
+    "summary": "Grants for new projects, programs, or innovative activities that connect emerging technologies with the computing community, supporting activities not covered by existing Computer Society programs."
   },
   "fe9c7fb208bdcb934a303be95dc48ca5d82a152c": {
     "title": "Community Broadening Participation Initiative (Call for Proposals)",
@@ -1447,9 +1447,9 @@
   },
   "6b92e9c5d8312771f94a45283a90cc260ebca81d": {
     "title": "Community Broadening Participation Award",
-    "amount": "Not specified",
+    "amount": "Typically $5,000 (varies by awardee)",
     "deadline": "Not specified",
-    "summary": "Offers funding to community‑based projects that broaden participation in STEM, such as AI immersion programs and rural digital‑divide initiatives."
+    "summary": "Offers funding to community projects that broaden participation in STEM, such as AI immersion programs and rural digital outreach initiatives."
   },
   "30679890fefddd96e2d0a6aee2e6cc39389e9cb8": {
     "title": "TCSE Conference Broadening Participation Initiatives",
@@ -1466,8 +1466,8 @@
   "2143cf252adfbdd63e3086ddeb25f75db3d5d1f2": {
     "title": "IEEE Signal Processing Society Member Driven Initiatives (MDI) Program",
     "amount": "Up to US$3,500 for in‑person or hybrid events; up to US$2,500 for virtual events",
-    "deadline": "Cycle 1 deadline typically January; Cycle 2 deadline typically June (India follows Cycle 1)",
-    "summary": "Provides funding to SPS members and chapters to support local volunteer‑driven activities such as seasonal schools, forums, regional meetings, and chapter initiatives. Eligible proposals must include a detailed budget and meet specific eligibility criteria."
+    "deadline": "Cycle 1 proposals typically due in January; Cycle 2 proposals typically due in June (dates may vary)",
+    "summary": "Provides funding to SPS members and chapters to support local volunteer‑driven activities such as seasonal schools, forums, regional meetings, and chapter initiatives. Eligible events may be in‑person, hybrid, or virtual, with specific budget limits."
   },
   "ae7e67f0b2210531be2e118e950ad3daac7f1772": {
     "title": "Technical Education Program (RAS-TEP) – Main Track TEP",
